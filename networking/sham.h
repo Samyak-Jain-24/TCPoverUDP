@@ -1,4 +1,4 @@
-#ifndef SHAM_H
+﻿#ifndef SHAM_H
 #define SHAM_H
 
 #include <stdint.h>
@@ -10,6 +10,7 @@
 #define TIMEOUT_MS 500
 #define BUFFER_SIZE 8192
 
+/* The base protocol header structure for all S.H.A.M. packets */
 // S.H.A.M. Header Structure
 struct sham_header {
     uint32_t seq_num;     // Sequence Number
