@@ -33,6 +33,7 @@ struct sham_packet {
 #define SHAM_DROP 0x8000  // Drop notification flag
 
 // Connection states
+/* Defines the TCP-like state machine phases for connection tracking */
 typedef enum {
     STATE_CLOSED,
     STATE_LISTEN,
