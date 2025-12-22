@@ -1,4 +1,4 @@
-#include <stdio.h>
+﻿#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <unistd.h>
@@ -229,6 +229,7 @@ int select_with_timeout(int sockfd, int timeout_ms) {
     return select(max_fd + 1, &readfds, NULL, NULL, &timeout);
 }
 
+/* Executes the three-way handshake (SYN -> SYN-ACK -> ACK) to establish reliable connection */
 int handle_handshake(struct connection* conn) {
     struct sham_packet packet;
     fd_set readfds;
