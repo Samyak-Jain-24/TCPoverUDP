@@ -71,7 +71,7 @@ struct connection {
     uint16_t send_window;
     uint16_t recv_window;
     
-    // Sliding window
+    // Sliding window - maintains in-flight packets for reliable transfer
     struct sham_packet window[MAX_WINDOW_SIZE];
     struct timer_info timers[MAX_WINDOW_SIZE];
     int window_start;
