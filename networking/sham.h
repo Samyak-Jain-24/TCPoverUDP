@@ -28,7 +28,7 @@ struct sham_packet {
 
 // Flag definitions
 #define SHAM_SYN 0x1
-#define SHAM_ACK 0x2
+#define SHAM_ACK 0x2      // Cumulative acknowledgment flag
 #define SHAM_FIN 0x4
 #define SHAM_DROP 0x8000  // Drop notification flag
 
