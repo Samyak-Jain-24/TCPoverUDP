@@ -16,7 +16,7 @@ struct sham_header {
     uint32_t seq_num;     // Sequence Number
     uint32_t ack_num;     // Acknowledgment Number
     uint16_t flags;       // Control flags (SYN, ACK, FIN)
-    uint16_t window_size; // Flow control window size
+    uint16_t window_size; // Advertised receiver window for flow control
 };
 
 // S.H.A.M. Packet Structure
