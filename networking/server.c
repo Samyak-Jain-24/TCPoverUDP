@@ -1,4 +1,4 @@
-#include <stdio.h>
+﻿#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <unistd.h>
@@ -184,6 +184,7 @@ void stop_timer(struct connection* conn, uint32_t seq_num) {
     }
 }
 
+/* Scans active timers to trigger retransmission for unacknowledged packets */
 int check_timeouts(struct connection* conn) {
     struct timeval now;
     gettimeofday(&now, NULL);
