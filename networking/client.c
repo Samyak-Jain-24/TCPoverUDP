@@ -56,6 +56,7 @@ void init_connection(struct connection* conn, int sockfd, double loss_rate) {
     conn->recv_buffer_size = 0;
 }
 
+/* Simulates network unreliability by pseudo-randomly dropping packets based on loss_rate */
 int should_drop_packet(double loss_rate) {
     if (loss_rate <= 0.0) return 0;
     return (rand() / (double)RAND_MAX) < loss_rate;
