@@ -481,6 +481,7 @@ int handle_file_transfer_with_filename(struct connection* conn, char* output_fil
     return 0;
 }
 
+/* Manages graceful teardown of connection exchanging FIN and ACK flags */
 int handle_termination(struct connection* conn, int initiated_by_us) {
     struct sham_packet packet;
     fd_set readfds;
