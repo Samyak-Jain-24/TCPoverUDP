@@ -541,6 +541,7 @@ int handle_termination(struct connection* conn, int initiated_by_us) {
     return 0;
 }
 
+/* Provides interactive bidirectional text communication over the reliable UDP tunnel */
 int handle_chat_mode(struct connection* conn) {
     struct sham_packet packet, send_packet_data;
     char input_buffer[MAX_DATA_SIZE];
